@@ -76,5 +76,6 @@ void student::display() {
         << " | Age: " << age
         << " | Roll No: " << rollnumber
         << " | GPA: " << gpa
-        << " | Grade: " << calgpa(gpa) << endl;
+        << " | Grade: " << calcGrade(gpa) << endl;
 }
+
